@@ -19,7 +19,7 @@ Qt/GTK & Electron dev environments
 
 Docker/podman, VS Code integration
 
-💻 Workstation Edition (Next Phase)
+3. 💻 Workstation Edition (Next Phase)
 Productivity-focused scheduler tuning
 
 Audio/visual creative tool optimizations
@@ -28,7 +28,7 @@ Integration with IDEs, render engines
 
 Optional security sandbox for workflows
 
-🖥️ Server Edition
+4. 🖥️ Server Edition
 Headless or minimal GUI
 
 Network stack & I/O tuning
